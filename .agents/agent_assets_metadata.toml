@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "Cpmwo0YB6IFWz9fZhLWKW"
+uri = "file://careerai-source.zip"
+type = "unspecified"
+title = "CareerAI 源代码 (careerai-source.zip)"
+
+[[outputs]]
+id = "QKu18N8uE-yMOZhzkx8sT"
+uri = "file://careerai-admin-prd.md"
+type = "text"
+title = "CareerAI 后台管理系统 · 已实现功能 PRD"
